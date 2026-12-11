@@ -1,4 +1,3 @@
-# Heart-Stroke-Prediction
 # 💓 Heart Disease Prediction using Machine Learning
 
 A Machine Learning web application that predicts the risk of heart disease based on user-provided health parameters. The application uses the **K-Nearest Neighbors (KNN)** algorithm and provides predictions through an interactive Streamlit interface.
@@ -33,7 +32,7 @@ A Machine Learning web application that predicts the risk of heart disease based
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/prince803tiwari/Heart-Stroke-Prediction.git
+   git clone https://github.com/prince803tiwari/Heart-Disease-Prediction.git
    ```
 
 2. Navigate to the project folder:
